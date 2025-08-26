@@ -1,0 +1,420 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 14px;
+  --background: #ffffff;
+  --foreground: oklch(0.145 0 0);
+  --card: #ffffff;
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  
+  /* Updated Primary Colors */
+  --primary: #6F4AE6;
+  --primary-foreground: #ffffff;
+  --primary-hover: #5B3DCA;
+  
+  --secondary: oklch(0.95 0.0058 264.53);
+  --secondary-foreground: #030213;
+  --muted: #ececf0;
+  --muted-foreground: #717182;
+  --accent: #e9ebef;
+  --accent-foreground: #030213;
+  
+  /* Updated System Colors */
+  --destructive: #E5484D;
+  --destructive-foreground: #ffffff;
+  --success: #2FB67E;
+  --success-foreground: #ffffff;
+  --warning: #d97706;
+  --warning-foreground: #ffffff;
+  --info: #0A84FF;
+  --info-foreground: #ffffff;
+  
+  --border: rgba(0, 0, 0, 0.1);
+  --input: transparent;
+  --input-background: #f3f3f5;
+  --switch-background: #cbced4;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: oklch(0.708 0 0);
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --radius: 0.625rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: #6F4AE6;
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+
+  /* Design System Tokens - Neutral Grays */
+  --neutral-50: #fafafa;
+  --neutral-100: #f5f5f5;
+  --neutral-200: #e5e5e5;
+  --neutral-300: #d4d4d4;
+  --neutral-400: #a3a3a3;
+  --neutral-500: #737373;
+  --neutral-600: #525252;
+  --neutral-700: #404040;
+  --neutral-800: #262626;
+  --neutral-900: #171717;
+
+  /* Additional Status Colors for Comprehensive Project Status */
+  --pink-500: #ec4899;
+  --yellow-500: #eab308;
+  --yellow-600: #ca8a04;
+  --purple-500: #a855f7;
+  --orange-500: #f97316;
+  --red-600: #dc2626;
+  --blue-500: #3b82f6;
+  --green-500: #22c55e;
+  --cyan-500: #06b6d4;
+
+  /* Wireframe Mode Colors */
+  --wireframe-bg: #ffffff;
+  --wireframe-border: #000000;
+  --wireframe-text: #000000;
+  --wireframe-fill: #f5f5f5;
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.145 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.145 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: #6F4AE6;
+  --primary-foreground: #ffffff;
+  --primary-hover: #5B3DCA;
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: #E5484D;
+  --destructive-foreground: #ffffff;
+  --border: oklch(0.269 0 0);
+  --input: oklch(0.269 0 0);
+  --ring: oklch(0.439 0 0);
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: #6F4AE6;
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(0.269 0 0);
+  --sidebar-ring: oklch(0.439 0 0);
+
+  /* Dark mode status colors */
+  --pink-500: #ec4899;
+  --yellow-500: #eab308;
+  --yellow-600: #ca8a04;
+  --purple-500: #a855f7;
+  --orange-500: #f97316;
+  --red-600: #dc2626;
+  --blue-500: #3b82f6;
+  --green-500: #22c55e;
+  --cyan-500: #06b6d4;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-hover: var(--primary-hover);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-info: var(--info);
+  --color-info-foreground: var(--info-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  
+  /* Additional status color utilities */
+  --color-pink-500: var(--pink-500);
+  --color-yellow-500: var(--yellow-500);
+  --color-yellow-600: var(--yellow-600);
+  --color-purple-500: var(--purple-500);
+  --color-orange-500: var(--orange-500);
+  --color-red-600: var(--red-600);
+  --color-blue-500: var(--blue-500);
+  --color-green-500: var(--green-500);
+  --color-cyan-500: var(--cyan-500);
+  
+  /* Wireframe mode utilities */
+  --color-wireframe-bg: var(--wireframe-bg);
+  --color-wireframe-border: var(--wireframe-border);
+  --color-wireframe-text: var(--wireframe-text);
+  --color-wireframe-fill: var(--wireframe-fill);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+}
+
+/* Base typography - Inter font family */
+@layer base {
+  :where(:not(:has([class*=" text-"]), :not(:has([class^="text-"])))) {
+    h1 {
+      font-size: 2rem;
+      font-weight: 600;
+      line-height: 1.25;
+      font-family: 'Inter', sans-serif;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      line-height: 1.3;
+      font-family: 'Inter', sans-serif;
+    }
+
+    h3 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      line-height: 1.35;
+      font-family: 'Inter', sans-serif;
+    }
+
+    h4 {
+      font-size: 1rem;
+      font-weight: 500;
+      line-height: 1.4;
+      font-family: 'Inter', sans-serif;
+    }
+
+    p {
+      font-size: 1rem;
+      font-weight: 400;
+      line-height: 1.5;
+      font-family: 'Inter', sans-serif;
+    }
+
+    label {
+      font-size: 0.875rem;
+      font-weight: 500;
+      line-height: 1.4;
+      font-family: 'Inter', sans-serif;
+    }
+
+    button {
+      font-size: 0.875rem;
+      font-weight: 500;
+      line-height: 1.4;
+      font-family: 'Inter', sans-serif;
+    }
+
+    input {
+      font-size: 0.875rem;
+      font-weight: 400;
+      line-height: 1.4;
+      font-family: 'Inter', sans-serif;
+    }
+  }
+}
+
+html {
+  font-size: var(--font-size);
+}
+
+/* Wireframe Mode */
+.wireframe-mode {
+  --background: var(--wireframe-bg);
+  --foreground: var(--wireframe-text);
+  --card: var(--wireframe-bg);
+  --card-foreground: var(--wireframe-text);
+  --primary: var(--wireframe-border);
+  --primary-foreground: var(--wireframe-bg);
+  --border: var(--wireframe-border);
+  --muted: var(--wireframe-fill);
+  --muted-foreground: var(--wireframe-text);
+}
+
+.wireframe-mode * {
+  border-color: var(--wireframe-border) !important;
+  color: var(--wireframe-text) !important;
+}
+
+.wireframe-mode .bg-primary {
+  background-color: var(--wireframe-fill) !important;
+  color: var(--wireframe-text) !important;
+}
+
+.wireframe-mode .bg-success,
+.wireframe-mode .bg-destructive,
+.wireframe-mode .bg-warning,
+.wireframe-mode .bg-info {
+  background-color: var(--wireframe-fill) !important;
+  color: var(--wireframe-text) !important;
+}
+
+/* Custom utilities */
+.text-success {
+  color: var(--success);
+}
+
+.text-warning {
+  color: var(--warning);
+}
+
+.text-info {
+  color: var(--info);
+}
+
+.bg-success {
+  background-color: var(--success);
+}
+
+.bg-warning {
+  background-color: var(--warning);
+}
+
+.bg-info {
+  background-color: var(--info);
+}
+
+/* Additional status utilities */
+.bg-pink-500 {
+  background-color: var(--pink-500);
+}
+
+.bg-yellow-500 {
+  background-color: var(--yellow-500);
+}
+
+.bg-yellow-600 {
+  background-color: var(--yellow-600);
+}
+
+.bg-purple-500 {
+  background-color: var(--purple-500);
+}
+
+.bg-orange-500 {
+  background-color: var(--orange-500);
+}
+
+.bg-red-600 {
+  background-color: var(--red-600);
+}
+
+.bg-blue-500 {
+  background-color: var(--blue-500);
+}
+
+.bg-green-500 {
+  background-color: var(--green-500);
+}
+
+.bg-cyan-500 {
+  background-color: var(--cyan-500);
+}
+
+.text-pink-500 {
+  color: var(--pink-500);
+}
+
+.text-yellow-500 {
+  color: var(--yellow-500);
+}
+
+.text-yellow-600 {
+  color: var(--yellow-600);
+}
+
+.text-purple-500 {
+  color: var(--purple-500);
+}
+
+.text-orange-500 {
+  color: var(--orange-500);
+}
+
+.text-red-600 {
+  color: var(--red-600);
+}
+
+.text-blue-500 {
+  color: var(--blue-500);
+}
+
+.text-green-500 {
+  color: var(--green-500);
+}
+
+.text-cyan-500 {
+  color: var(--cyan-500);
+}
+
+/* Typography Scale - Inter */
+.text-xs { font-size: 0.75rem; }
+.text-sm { font-size: 0.875rem; }
+.text-base { font-size: 1rem; }
+.text-lg { font-size: 1.125rem; }
+.text-xl { font-size: 1.25rem; }
+.text-2xl { font-size: 1.5rem; }
+.text-3xl { font-size: 1.875rem; }
+.text-4xl { font-size: 2.25rem; }
+
+.font-regular { font-weight: 400; }
+.font-medium { font-weight: 500; }
+.font-semibold { font-weight: 600; }
+.font-bold { font-weight: 700; }
